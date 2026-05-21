@@ -1,0 +1,18 @@
+watchlist:
+  - AAPL
+  - MSFT
+  - INFY
+  - TSLA
+  - NVDA
+
+filters:
+  rsi_above: 70
+  above_ma50: true
+
+period: "1y"
+interval: "1d"
+
+alerts:
+  channels:
+    - telegram
+    - whatsapp
